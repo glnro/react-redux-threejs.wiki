@@ -1,6 +1,10 @@
 ### See the [ReadMe](https://github.com/GLNRO/react-redux-threejs/blob/master/README.md) to get started after cloning the application. 
 
 ### Resources
+
+### Dependencies
+The following lists document the package dependencies for this template. 
+
    * Dependent Packages
       - react
       - react-dom
