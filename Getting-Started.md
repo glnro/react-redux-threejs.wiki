@@ -1,0 +1,39 @@
+### See the Readme to get started after cloning the application. 
+
+### Resources
+   * Dependent Packages
+      - react
+      - react-dom
+      - react-redux
+      - react-router
+      - redux
+      - redux-thunk
+      - babel-polyfill
+
+   * Packages for Development
+      - babel
+      - babel-core
+      - babel-loader
+      - babel-plugin-add-module-exports
+      - babel-preset-es2015
+      - babel-preset-latest
+      - babel-preset-react
+      - babel-preset-stage0
+      - file-loader
+      - html-webpack-plugin
+      - redux-logger
+      - webpack
+      - webpack-dev-server
+      - webpack-shell-plugin
+
+   * Packages for Testing
+      - chai
+      - chai-enzyme
+      - chai-http
+      - enzyme
+      - jsdom
+      - jsdom-global
+      - mocha
+      - react-addons-test-utils
+      - sinon
+
