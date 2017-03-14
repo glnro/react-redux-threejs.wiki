@@ -23,4 +23,4 @@ This guide will go step by step in configuring the boilerplate code to get a bas
 
 ***
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;T&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;T&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;T&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;T&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;T&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;T[Getting Started](https://github.com/GLNRO/react-redux-threejs/wiki/Getting-Started) ← Previous | Next → [Initialization](https://github.com/GLNRO/react-redux-threejs/wiki/Initialization)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Getting Started](https://github.com/GLNRO/react-redux-threejs/wiki/Getting-Started) ← Previous | Next → [Initialization](https://github.com/GLNRO/react-redux-threejs/wiki/Initialization)
