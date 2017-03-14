@@ -1,9 +1,9 @@
 ### See the [ReadMe](https://github.com/GLNRO/react-redux-threejs/blob/master/README.md) to get started after cloning the application. 
 
 ### Resources
-  * React Docs
-  * Redux Docs
-  * ThreeJS Docs
+  * [React Docs](https://facebook.github.io/react/)
+  * [Redux Docs](http://redux.js.org/)
+  * [ThreeJS Docs](https://threejs.org/)
 
 ***
 
@@ -11,11 +11,11 @@
 The following lists document the package dependencies for this template. 
 
    * Dependent Packages
-      - react
+      - [react](https://www.npmjs.com/package/react)
       - react-dom
       - react-redux
       - react-router
-      - redux
+      - [redux](https://www.npmjs.com/package/redux)
       - redux-thunk
       - babel-polyfill
 
