@@ -23,4 +23,4 @@ This guide will go step by step in configuring the boilerplate code to get a bas
 
 ***
 
-Next -> (Initialization) 
+-> Next [Initialization] 
