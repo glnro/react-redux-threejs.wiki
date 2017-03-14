@@ -1,6 +1,11 @@
 ### See the [ReadMe](https://github.com/GLNRO/react-redux-threejs/blob/master/README.md) to get started after cloning the application. 
 
 ### Resources
+  * React Docs
+  * Redux Docs
+  * ThreeJS Docs
+
+***
 
 ### Dependencies
 The following lists document the package dependencies for this template. 
@@ -41,3 +46,7 @@ The following lists document the package dependencies for this template.
       - react-addons-test-utils
       - sinon
 
+
+***
+
+Next [Building The Application](https://github.com/GLNRO/react-redux-threejs/wiki/Building-The-Application)
