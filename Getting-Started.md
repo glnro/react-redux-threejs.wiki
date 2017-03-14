@@ -1,4 +1,4 @@
-### See the [ReadMe](https://github.com/GLNRO/react-redux-threejs/blob/master/README.md) to get started after cloning the application. 
+### See the [ReadMe](https://github.com/GLNRO/react-redux-threejs/blob/master/README.md) to get started directly with the template after cloning the application. If you are interested in building the application from scratch, follow along:
 
 ### Resources
   * [React Docs](https://facebook.github.io/react/)
