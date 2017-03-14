@@ -49,4 +49,4 @@ The following lists document the package dependencies for this template.
 
 ***
 
-&nbsp;&nbsp;&nbsp;Next -> [Building The Application](https://github.com/GLNRO/react-redux-threejs/wiki/Building-The-Application)
+Next -> [Building The Application](https://github.com/GLNRO/react-redux-threejs/wiki/Building-The-Application)
