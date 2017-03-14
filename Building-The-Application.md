@@ -2,7 +2,7 @@
 
 ***
 
-This guide will go step by step in configuring the boilerplate code to get a basic react-redux application off the ground, implementing a ci/cd pipeline, and setting up a basic testing framework to facilitate TDD.
+#### This guide will go step by step in configuring the boilerplate code to get a basic react-redux application off the ground, implementing a ci/cd pipeline, and setting up a basic testing framework to facilitate TDD.
 
 * [Initialization](https://github.com/GLNRO/react-redux-threejs/wiki/Initialization)
    + Set Up / Installation
