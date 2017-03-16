@@ -1,1 +1,1 @@
-Initializing the App
+If starting from scratch with a new repository 
