@@ -4,6 +4,7 @@
   * [React Docs](https://facebook.github.io/react/)
   * [Redux Docs](http://redux.js.org/)
   * [ThreeJS Docs](https://threejs.org/)
+  * [Unit Testing](http://ericnish.io/blog/how-to-unit-test-react-redux-components/)
 
 ***
 
